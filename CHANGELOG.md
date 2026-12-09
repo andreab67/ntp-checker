@@ -10,6 +10,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 - Replace psycopg2 with psycopg[binary]==3.3.7 in the checker and dashboard; preserve PostgreSQL queries and sample writes.
+- Pin psycopg[binary]==3.3.10 in the checker and dashboard images, the CI workflow and the README.
 
 ### Added
 - `LICENSE` (BSD 3-Clause).
