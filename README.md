@@ -175,7 +175,7 @@ In production the dashboard image is served by **gunicorn** on port
 
 ## Quick start (local)
 
-**Prerequisites**: Python 3.11, a reachable PostgreSQL instance,
+**Prerequisites**: Python 3.14, a reachable PostgreSQL instance,
 an SSH key accepted by the remote NTP host.
 
 ```bash
@@ -203,7 +203,7 @@ To exercise alerting locally, also export `EMAIL_SENDER`,
 
 ## Container build
 
-Two independent images (both Python 3.11-slim, non-root user):
+Two independent images (both Python 3.14-slim, non-root user):
 
 ```bash
 docker build -f Dockerfile.checker   -t ntp-checker/checker:dev   .
